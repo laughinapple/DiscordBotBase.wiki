@@ -1,5 +1,9 @@
 # NamaraGenesisリアルHLN-Abot
 
+## URLs
+
+- glitch: https://glitch.com/edit/#!/icy-lofty-gargoyleosaurus
+
 ### 別ブランチをデプロイする #6
 
 #### 準備
